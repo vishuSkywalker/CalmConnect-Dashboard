@@ -30,8 +30,12 @@ export default function Schedule() {
       <main className="flex-1 md:ml-64 p-6 md:p-10 max-w-3xl mx-auto w-full">
         {/* Header */}
         <header className="mb-8 flex items-center gap-4 md:hidden">
-          <Link href="/find" className="w-10 h-10 rounded-full bg-white border border-border-color flex items-center justify-center text-text-main">
-            <ChevronLeft className="w-5 h-5" />
+          <Link
+            href="/find"
+            aria-label="Back to Search"
+            className="w-10 h-10 rounded-full bg-white border border-border-color flex items-center justify-center text-text-main focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+          >
+            <ChevronLeft className="w-5 h-5" aria-hidden="true" />
           </Link>
           <h1 className="text-xl font-display font-bold text-primary-dark">Schedule Session</h1>
         </header>

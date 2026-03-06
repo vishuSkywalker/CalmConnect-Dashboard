@@ -69,8 +69,12 @@ export default function FindTherapist() {
       <main className="flex-1 md:ml-64 p-6 md:p-10 max-w-4xl mx-auto w-full">
         {/* Header */}
         <header className="mb-8 flex items-center gap-4 md:hidden">
-          <Link href="/" className="w-10 h-10 rounded-full bg-white border border-border-color flex items-center justify-center text-text-main">
-            <ChevronLeft className="w-5 h-5" />
+          <Link
+            href="/"
+            aria-label="Back to Dashboard"
+            className="w-10 h-10 rounded-full bg-white border border-border-color flex items-center justify-center text-text-main focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+          >
+            <ChevronLeft className="w-5 h-5" aria-hidden="true" />
           </Link>
           <h1 className="text-2xl font-display font-bold text-primary-dark">Find Therapist</h1>
         </header>
@@ -83,15 +87,19 @@ export default function FindTherapist() {
         {/* Search and Filter */}
         <div className="flex gap-3 mb-8">
           <div className="flex-1 relative">
-            <Search className="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-text-muted" />
+            <Search className="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-text-muted" aria-hidden="true" />
             <input 
               type="text" 
+              aria-label="Search therapists"
               placeholder="Search by name, specialty, or condition..." 
               className="w-full bg-white border border-border-color rounded-2xl py-4 pl-12 pr-4 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
             />
           </div>
-          <button className="w-14 h-14 bg-white border border-border-color rounded-2xl flex items-center justify-center text-text-main hover:bg-neutral-surface transition-colors shrink-0">
-            <Filter className="w-5 h-5" />
+          <button
+            aria-label="Filter therapists"
+            className="w-14 h-14 bg-white border border-border-color rounded-2xl flex items-center justify-center text-text-main hover:bg-neutral-surface transition-colors shrink-0 focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+          >
+            <Filter className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
 
