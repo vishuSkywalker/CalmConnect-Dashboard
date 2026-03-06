@@ -1,0 +1,3 @@
+## 2024-05-24 - Icon-Only Button Accessibility Pattern
+**Learning:** In the CalmConnect dashboard and find therapist pages, there were several icon-only buttons (like Message Therapist, View Profile, and Filter) lacking `aria-label` attributes. Without these, screen reader users only hear "button" and lack context on what the action does. Furthermore, icons themselves should be hidden from screen readers using `aria-hidden="true"` to prevent redundant or confusing announcements.
+**Action:** Always pair icon-only `<button>` and `<Link>` elements with descriptive `aria-label`s, and set `aria-hidden="true"` on the SVG/icon component inside them. Additionally, ensure they have clear `focus-visible` styles for keyboard users.

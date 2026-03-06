@@ -118,8 +118,11 @@ export default function Dashboard() {
                   <button className="flex-1 bg-white text-primary-dark font-bold py-3 rounded-xl hover:bg-primary-light transition-colors">
                     Join Session
                   </button>
-                  <button className="px-4 py-3 bg-white/10 rounded-xl hover:bg-white/20 transition-colors">
-                    <MessageCircle className="w-5 h-5" />
+                  <button
+                    aria-label="Message Therapist"
+                    className="px-4 py-3 bg-white/10 rounded-xl hover:bg-white/20 transition-colors focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+                  >
+                    <MessageCircle className="w-5 h-5" aria-hidden="true" />
                   </button>
                 </div>
               </div>
@@ -149,8 +152,11 @@ export default function Dashboard() {
                         </div>
                       </div>
                     </div>
-                    <button className="w-10 h-10 rounded-full bg-primary-light text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
-                      <ChevronRight className="w-5 h-5" />
+                    <button
+                      aria-label={`View ${therapist.name}'s profile`}
+                      className="w-10 h-10 rounded-full bg-primary-light text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+                    >
+                      <ChevronRight className="w-5 h-5" aria-hidden="true" />
                     </button>
                   </div>
                 ))}
@@ -169,8 +175,11 @@ export default function Dashboard() {
                     <span className="text-xs font-bold text-[#b88655] uppercase tracking-wider mb-2 block">Meditation</span>
                     <h3 className="font-bold text-lg mb-1">Mindful Breathing</h3>
                     <p className="text-sm text-text-muted mb-4">5 mins • Focus</p>
-                    <button className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-[#b88655] group-hover:scale-110 transition-transform">
-                      <Play className="w-4 h-4 ml-1" />
+                    <button
+                      aria-label="Start Mindful Breathing exercise"
+                      className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-[#b88655] group-hover:scale-110 transition-transform focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+                    >
+                      <Play className="w-4 h-4 ml-1" aria-hidden="true" />
                     </button>
                   </div>
                 </div>
@@ -181,8 +190,11 @@ export default function Dashboard() {
                     <span className="text-xs font-bold text-[#5c82a6] uppercase tracking-wider mb-2 block">Journaling</span>
                     <h3 className="font-bold text-lg mb-1">Gratitude Log</h3>
                     <p className="text-sm text-text-muted mb-4">10 mins • Reflection</p>
-                    <button className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-[#5c82a6] group-hover:scale-110 transition-transform">
-                      <Play className="w-4 h-4 ml-1" />
+                    <button
+                      aria-label="Start Gratitude Log exercise"
+                      className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-[#5c82a6] group-hover:scale-110 transition-transform focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
+                    >
+                      <Play className="w-4 h-4 ml-1" aria-hidden="true" />
                     </button>
                   </div>
                 </div>
